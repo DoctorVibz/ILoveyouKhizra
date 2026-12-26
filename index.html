@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff0f6">
+<title>Meri Jaan ❤️</title>
+<style>
+:root{--pink:#ff6fae;--rose:#ffb5d0;--purple:#9b8af5;--ink:#49344d;--cream:#fff9fc;--line:#f6d9e7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:radial-gradient(circle at 10% 5%,#ffe0ed 0,transparent 28%),radial-gradient(circle at 90% 20%,#e9e3ff 0,transparent 25%),var(--cream);overflow-x:hidden}
+button,a{font:inherit}.wrap{max-width:1080px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;color:#d94d91}.pill,.btn{border:0;border-radius:999px;padding:11px 17px;background:white;color:var(--ink);box-shadow:0 5px 18px #d98aae26;cursor:pointer;text-decoration:none}.btn.primary{background:linear-gradient(120deg,var(--pink),#b39aff);color:white;font-weight:800}.hero{text-align:center;padding:76px 16px 55px;position:relative}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.76rem;color:#bd6593;font-weight:800}.hero h1{font-size:clamp(2.7rem,8vw,5.7rem);line-height:1.02;margin:14px 0;color:#d94d91}.hero p{max-width:620px;margin:0 auto 24px;font-size:1.12rem;line-height:1.7}.heart{display:inline-block;animation:beat 1.3s infinite}@keyframes beat{50%{transform:scale(1.22)}}.float{position:absolute;font-size:26px;animation:float 5s ease-in-out infinite;opacity:.7}.f1{left:9%;top:20%}.f2{right:11%;top:38%;animation-delay:1s}.f3{left:18%;bottom:8%;animation-delay:2s}@keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:4px 0 32px}.section{margin:35px 0;padding:27px;border:1px solid var(--line);border-radius:28px;background:#ffffffc9;box-shadow:0 12px 35px #9d5d8520}.section h2{margin:0 0 8px;color:#c94f91;font-size:1.8rem}.sub{color:#876f86;margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{padding:18px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#fff,#fff5fa)}.card h3{margin:7px 0;color:#8c64bb}.emoji{font-size:1.8rem}.memory-photo{position:relative;aspect-ratio:3/4;border-radius:15px;background:linear-gradient(135deg,#ffe0ed,#e8e3ff);display:grid;place-items:center;font-size:2.6rem;margin-bottom:12px;overflow:hidden}.memory-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.memory-photo img.whole{object-fit:contain}.top{flex-wrap:wrap}.small{font-size:.9rem;color:#846f83;line-height:1.6}.letter button{margin-top:8px}.letter-content{display:none;margin-top:12px;padding:14px;border-radius:15px;background:#fff0f6;line-height:1.7}.letter.open .letter-content{display:block}.timeline{border-left:3px dotted #e7a5c4;margin-left:8px;padding-left:20px}.event{position:relative;margin:0 0 20px}.event:before{content:"";position:absolute;left:-28px;top:4px;width:13px;height:13px;border-radius:50%;background:#ed81b2;border:3px solid white;box-shadow:0 0 0 2px #edb4d0}.count{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0}.unit{background:#fff0f6;border-radius:17px;padding:14px 18px;min-width:76px}.unit strong{display:block;font-size:1.8rem;color:#c94f91}.unit span{font-size:.75rem;color:#846f83}.quiz-options{display:flex;gap:9px;flex-wrap:wrap}.urdu{font-size:1.18rem;color:#9a62b2;font-weight:800}.footer{text-align:center;padding:30px;color:#9b7d96}.gate{position:fixed;inset:0;background:#ffb5d0;z-index:10;display:grid;place-items:center;padding:20px}.gatebox{max-width:420px;width:100%;text-align:center;padding:32px;background:#ffffffed;border-radius:28px;box-shadow:0 20px 70px #895d8133}.gatebox h1{color:#d94d91}.gatebox input{width:100%;padding:14px;border:1px solid #e9bfd3;border-radius:13px;margin:12px 0;font-size:1rem}.err{color:#c0396b;min-height:22px}.hidden{display:none!important}.notice{background:#fff7dc;padding:12px 15px;border-radius:14px;color:#775c22;font-size:.88rem;line-height:1.5}.musicbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.confetti{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall 3.5s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
+@media(max-width:600px){.wrap{padding:13px}.hero{padding:55px 8px 40px}.section{padding:20px;border-radius:22px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="gate" id="gate">
+ <div class="gatebox">
+  <div style="font-size:3rem">💌</div><p class="eyebrow">A tiny place made with love</p>
+  <h1>For my favourite girl</h1>
+  <p>Only someone who knows the secret can come in… 🤭</p>
+  <form id="unlockForm"><label for="pass" style="display:block">What's your cute nickname only I can call you</label><input id="pass" type="password" autocomplete="off"><button class="btn primary" type="submit">Open my little world ❤️</button></form>
+  <div class="err" id="error"></div>
+  <p class="small">A little surprise, for Meri Jann</p>
+ </div>
+</div>
+<main id="site" class="hidden">
+<div class="wrap">
+ <header class="top"><div class="brand">♡ our little secret place</div><button class="pill" id="musicBtn">▶ A Little Song for My Rani :)</button></header>
+ <section class="hero">
+  <span class="float f1">🌷</span><span class="float f2">💗</span><span class="float f3">✨</span>
+  <div class="eyebrow">A SMALL GIFT FOR ONE VERY IMPORTANT PERSON</div>
+  <h1>Meri Jaan <span class="heart">❤️</span></h1>
+  <p>So consider this as your little reminder that you're loved, adored, constantly on my mind, and very much stuck with a boy who's ridiculously obsessed with you. I hope you smile, and feel like the princess you are. Because if anyone deserves the world, it's you, my beautiful Khizra💗</p>
+  <a class="btn primary" href="#memories">Meri Shehzadi 💗</a>
+ </section>
+ <nav><a class="pill" href="#memories">Memories</a><a class="pill" href="#letters">Letters</a><a class="pill" href="#countdown">Countdown</a><a class="pill" href="#timeline">Our story</a><a class="pill" href="#surprise">Surprise</a><a class="pill" href="#urdu">Urdu</a><a class="pill" href="#game">Game</a></nav>
+ <section class="section" id="memories"><h2>Little moments, big feelings 📸</h2><p class="sub">A few moments I want to keep close.</p>
+  <div class="grid">
+   <article class="card"><div class="memory-photo"><img src="assets/baat-pakki.jpg" alt="Khizra at our Baat Pakki" onerror="this.remove();this.parentElement.textContent='🌸';"></div><h3>Baat Pakki — 7 November 2026</h3><p class="small">Even from far away, seeing you in pink, with your mehndi and our matching dupatta, made that day unforgettable. I wished I could've been right there beside you.</p></article>
+   <article class="card"><div class="memory-photo"><img src="assets/bouquet.jpg" class="whole" alt="The bouquet I drew for you" onerror="this.remove();this.parentElement.textContent='💐';"></div><h3>A little bouquet for you</h3><p class="small">A small drawing, made with a lot of affection. You make even the simplest gestures feel special.</p></article>
+   <article class="card"><div class="memory-photo"><img src="assets/polaroid.jpg" alt="A Polaroid keepsake" onerror="this.remove();this.parentElement.textContent='📷';"></div><h3>A picture to keep close</h3><p class="small">For my wallet, my car, or anywhere I need a tiny reminder of my favourite person.</p></article>
+  </div>
+ </section>
+ <section class="section" id="letters"><h2>Open when… 💌</h2><p class="sub">Pick whichever little note you need today.</p>
+  <div class="grid">
+   <article class="card letter"><div class="emoji">🥺</div><h3>When you miss me</h3><button class="btn primary reveal">Open letter</button><div class="letter-content">I miss you too, meri jaan. I wish I could turn the distance into just a few steps and come sit beside you. Until then, remember that you're in my thoughts in all the little moments of my day. ❤️</div></article>
+   <article class="card letter"><div class="emoji">🌧️</div><h3>When you feel low</h3><button class="btn primary reveal">Open letter</button><div class="letter-content">You don't have to pretend to be okay with me. You can tell me what's on your mind, be quiet, or just let me keep you company. I'm here to listen. May Allah make things easy for you and put peace in your heart. 🫶</div></article>
+   <article class="card letter"><div class="emoji">🎀</div><h3>When you need a reminder</h3><button class="btn primary reveal">Open letter</button><div class="letter-content">You're loved, appreciated, and so important to me. I adore your clever little mind, your cheeky side, and all the tiny things that make you you. Never doubt how special you are to me. ❤️</div></article>
+  </div>
+ </section>
+ <section class="section" id="countdown"><h2>Until I see you again ✈️</h2><p class="sub">A little countdown until I meet my future Irreplaceable❤️ wife</p>
+  <div class="count" id="timer"><div class="unit"><strong>—</strong><span>Days</span></div><div class="unit"><strong>—</strong><span>Hours</span></div><div class="unit"><strong>—</strong><span>Minutes</span></div><div class="unit"><strong>—</strong><span>Seconds</span></div></div>
+  <p class="small" style="text-align:center">Inshallah, the wait will be worth it. ❤️</p>
+ </section>
+ <section class="section" id="timeline"><h2>Our little story 🧸</h2><p class="sub">A few chapters of something I hope keeps growing.</p>
+  <div class="timeline">
+   <div class="event"><strong>The families brought us together</strong><p class="small">A new introduction, a few conversations, and slowly getting comfortable with each other.</p></div>
+   <div class="event"><strong>Our calls became our thing</strong><p class="small">Hearing your voice made the distance feel a little smaller.</p></div>
+   <div class="event"><strong>7 November 2026 — Baat Pakki</strong><p class="small">A special day for both families, and a day I'll always remember.</p></div>
+   <div class="event"><strong>More chapters to come…</strong><p class="small">More memories, more laughter, more ordinary days together. Inshallah. ❤️</p></div>
+  </div>
+ </section>
+ <section class="section" id="surprise"><h2>One very important question 🤨</h2><p class="sub">Please think carefully before answering.</p>
+  <div class="card"><h3>Who is the luckiest person because he gets to call you his fiancée?</h3><div class="quiz-options"><button class="btn primary answer">Me, obviously 😌</button><button class="btn answer">You? 🤭</button><button class="btn answer">The whole world</button></div><p id="quizReply" class="small" aria-live="polite"></p></div>
+  <div style="text-align:center;margin-top:18px"><button class="btn primary" id="confettiBtn">Tap for a little happiness ✨</button></div>
+ </section>
+ <section class="section" id="urdu"><h2>A little Urdu for you 🌙</h2><p class="sub">I love making you smile</p>
+  <div class="card"><p class="urdu">Tum meri bohot pyaari si khushi ho. ❤️</p><p class="urdu">Allah tumhein hamesha khush rakhe aur apni hifazat mein rakhe. Ameen.</p><p class="urdu">Ek toh yeh itni pyaari hai, aur hai bhi meri… aayy hayeeee! 🤭</p></div>
+ </section>
+ <section class="section"><h2>Our song? 🎶</h2><div class="musicbar"><button class="btn primary" id="musicToggle">▶ Play / pause</button></div><audio id="audio" src="assets/tu-hi-mera.mp3" loop></audio><audio id="audio2" src="assets/pehli-nazar-mein.mp3" loop></audio></section>
+ <section class="section" id="game"><h2>How Well Do You Know Sadeem? 🤭</h2><p class="sub">A playful quiz about me. Choose wisely, meri jaan.</p>
+  <div class="card"><p class="small" id="gStep"></p><h3 id="gQ"></h3><div class="quiz-options" id="gOpts"></div><p class="urdu" id="gReply" aria-live="polite"></p><button class="btn primary hidden" id="gNext">Next ➜</button></div></section>
+ <footer class="footer">Made with love, just for you. <span class="heart">❤️</span><br><span class="small">From your honey. I love you Khizra</span></footer>
+</div>
+</main>
+<script src="script.js"></script>
+</body></html>
